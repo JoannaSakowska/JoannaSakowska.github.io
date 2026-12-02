@@ -5,12 +5,20 @@
     <link>https://joannasakowska.github.io/publication/</link>
       <atom:link href="https://joannasakowska.github.io/publication/index.xml" rel="self" type="application/rss+xml" />
     <description>Publications</description>
-    <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><lastBuildDate>Mon, 30 Mar 2026 00:00:00 +0000</lastBuildDate>
+    <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><lastBuildDate>Wed, 18 Nov 2026 00:00:00 +0000</lastBuildDate>
     <image>
       <url>https://joannasakowska.github.io/media/icon_hude20de9661a447c1e887f7aaef88854c_11184_512x512_fill_lanczos_center_3.png</url>
       <title>Publications</title>
       <link>https://joannasakowska.github.io/publication/</link>
     </image>
+    
+    <item>
+      <title>Discovery of HEC14- an ultra-faint stellar system in M31’s outer halo at the globular cluster–dwarf galaxy boundary</title>
+      <link>https://joannasakowska.github.io/publication/sakowska_2026c/</link>
+      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://joannasakowska.github.io/publication/sakowska_2026c/</guid>
+      <description></description>
+    </item>
     
     <item>
       <title>Andromeda XXXVI discovery of a new ultra-faint dwarf galaxy towards M31</title>
